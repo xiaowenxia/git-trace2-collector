@@ -1,0 +1,913 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+    
+  <url>
+    <loc>https://docs.qoder.com/Credits</loc>
+    <lastmod>2026-02-12T15:08:31.406Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/account/Billing</loc>
+    <lastmod>2026-02-12T15:08:31.399Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/account/pricing</loc>
+    <lastmod>2026-02-12T15:08:31.408Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/account/teams/about-redeem</loc>
+    <lastmod>2026-02-10T15:43:03.892Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/account/teams/domains</loc>
+    <lastmod>2026-01-28T03:36:34.363Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/account/teams/get-started-with-teams</loc>
+    <lastmod>2026-01-28T03:36:34.368Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/account/teams/members-and-roles</loc>
+    <lastmod>2026-01-28T03:36:34.370Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/account/teams/shared-add-on-credits</loc>
+    <lastmod>2026-02-10T15:43:03.887Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/account/teams/sso</loc>
+    <lastmod>2026-01-28T03:36:34.369Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/account/teams/teams-pricing</loc>
+    <lastmod>2026-02-10T16:11:03.271Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/cli/Skills</loc>
+    <lastmod>2026-02-12T14:08:38.904Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/cli/acp</loc>
+    <lastmod>2026-02-12T14:08:38.903Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/cli/qoder-action</loc>
+    <lastmod>2026-02-12T14:08:38.902Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/cli/quick-start</loc>
+    <lastmod>2026-02-12T14:08:38.906Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/cli/using-cli</loc>
+    <lastmod>2026-02-12T14:08:38.907Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/en/cli/user-guide/command</loc>
+    <lastmod>2026-02-12T14:08:38.908Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/en/cli/user-guide/subagent</loc>
+    <lastmod>2026-02-12T14:08:38.943Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/events/discount</loc>
+    <lastmod>2026-02-10T12:48:20.367Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/events/minimax</loc>
+    <lastmod>2026-02-15T16:42:20.341Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/events/newmodel</loc>
+    <lastmod>2026-02-15T16:42:20.339Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/events/referral</loc>
+    <lastmod>2026-01-28T03:36:34.432Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/extensions/skills</loc>
+    <lastmod>2026-02-12T14:08:38.943Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/extensions/subagent</loc>
+    <lastmod>2026-02-12T14:08:38.940Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com</loc>
+    <lastmod>2026-02-12T14:08:38.946Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/Credits</loc>
+    <lastmod>2026-02-12T15:08:31.414Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/account/Billing</loc>
+    <lastmod>2026-02-12T15:08:31.409Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/account/pricing</loc>
+    <lastmod>2026-02-12T15:08:31.409Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/account/teams/SSO</loc>
+    <lastmod>2026-01-28T03:36:34.434Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/account/teams/about-redeem</loc>
+    <lastmod>2026-02-10T15:43:03.891Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/account/teams/domains</loc>
+    <lastmod>2026-01-28T03:36:34.451Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/account/teams/get-started-with-teams</loc>
+    <lastmod>2026-01-28T03:36:34.456Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/account/teams/members-and-roles</loc>
+    <lastmod>2026-01-28T03:36:34.454Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/account/teams/shared-add-on-credits</loc>
+    <lastmod>2026-02-10T15:43:03.893Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/account/teams/teams-pricing</loc>
+    <lastmod>2026-02-12T14:08:39.066Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/cli/Skills</loc>
+    <lastmod>2026-02-12T14:08:39.138Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/cli/acp</loc>
+    <lastmod>2026-02-12T14:08:39.144Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/cli/command</loc>
+    <lastmod>2026-02-12T14:08:39.141Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/cli/qoder-action</loc>
+    <lastmod>2026-02-12T14:08:39.147Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/cli/quick-start</loc>
+    <lastmod>2026-02-12T14:08:39.144Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/cli/subagent</loc>
+    <lastmod>2026-02-12T14:08:39.143Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/cli/using-cli</loc>
+    <lastmod>2026-02-12T14:08:39.140Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/events/discount</loc>
+    <lastmod>2026-02-10T12:53:08.085Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/events/minimax</loc>
+    <lastmod>2026-02-15T16:42:20.337Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/events/newmodel</loc>
+    <lastmod>2026-02-15T16:42:20.335Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/events/referral</loc>
+    <lastmod>2026-01-28T03:36:34.497Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/extensions/skills</loc>
+    <lastmod>2026-02-12T14:08:39.269Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/extensions/subagent</loc>
+    <lastmod>2026-02-12T14:08:39.267Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja</loc>
+    <lastmod>2026-02-12T14:08:39.268Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/plugins/ai-chat</loc>
+    <lastmod>2026-02-12T14:08:39.273Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/plugins/database</loc>
+    <lastmod>2026-02-12T14:08:39.272Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/plugins/inline-chat</loc>
+    <lastmod>2026-02-12T14:08:39.295Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/plugins/introduction</loc>
+    <lastmod>2026-02-12T14:08:39.295Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/plugins/keyboard-shortcuts</loc>
+    <lastmod>2026-02-12T14:08:39.301Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/plugins/next</loc>
+    <lastmod>2026-02-12T14:08:39.297Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/plugins/quick-start</loc>
+    <lastmod>2026-02-12T14:08:39.301Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/plugins/settings</loc>
+    <lastmod>2026-02-12T14:08:39.298Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/qoderwork/introduction</loc>
+    <lastmod>2026-02-12T14:08:39.296Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/qoderwork/use-cases</loc>
+    <lastmod>2026-02-12T14:08:39.297Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/quick-start</loc>
+    <lastmod>2026-02-12T14:08:39.300Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/troubleshooting/common-issue</loc>
+    <lastmod>2026-02-12T14:08:39.340Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/troubleshooting/mcp-common-issue</loc>
+    <lastmod>2026-02-12T14:08:39.324Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/troubleshooting/terminal-execution-exceptions</loc>
+    <lastmod>2026-02-12T14:08:39.325Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/troubleshooting/troubleshooting-guide</loc>
+    <lastmod>2026-02-12T14:08:39.326Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/chat/agent</loc>
+    <lastmod>2026-02-12T14:08:39.329Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/chat/ask</loc>
+    <lastmod>2026-02-12T14:08:39.337Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/chat/browser-agent</loc>
+    <lastmod>2026-02-12T14:08:39.328Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/chat/context</loc>
+    <lastmod>2026-02-12T14:08:39.342Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/chat/memory</loc>
+    <lastmod>2026-02-12T14:08:39.341Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/chat/model-context-protocol</loc>
+    <lastmod>2026-02-12T14:08:39.368Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/chat/model-tier-selector</loc>
+    <lastmod>2026-02-25T06:46:59.068Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/chat/overview</loc>
+    <lastmod>2026-02-12T14:08:39.366Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/chat/plan-agent</loc>
+    <lastmod>2026-02-12T14:08:39.364Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/chat/tools</loc>
+    <lastmod>2026-02-12T14:08:39.363Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/commands</loc>
+    <lastmod>2026-02-12T14:08:39.367Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/configure-network-proxy</loc>
+    <lastmod>2026-02-12T14:08:39.368Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/deeplink</loc>
+    <lastmod>2026-02-12T14:08:39.370Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/diff-view</loc>
+    <lastmod>2026-02-12T14:08:39.369Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/indexing</loc>
+    <lastmod>2026-02-12T14:08:39.400Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/inline-chat</loc>
+    <lastmod>2026-02-12T14:08:39.397Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/keyboard-shortcuts</loc>
+    <lastmod>2026-02-12T14:08:39.398Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/next-edit-suggestion</loc>
+    <lastmod>2026-01-28T03:36:34.580Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/quest-mode</loc>
+    <lastmod>2026-02-12T14:08:39.399Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/repo-wiki</loc>
+    <lastmod>2026-02-12T14:08:39.401Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/ja/user-guide/rules</loc>
+    <lastmod>2026-02-12T14:08:39.402Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/plugins/ai-chat</loc>
+    <lastmod>2026-02-12T14:08:39.399Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/plugins/database</loc>
+    <lastmod>2026-02-12T14:08:39.401Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/plugins/inline-chat</loc>
+    <lastmod>2026-02-12T14:08:39.431Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/plugins/introduction</loc>
+    <lastmod>2026-02-12T14:08:39.430Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/plugins/keyboard-shortcuts</loc>
+    <lastmod>2026-02-12T14:08:39.435Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/plugins/next</loc>
+    <lastmod>2026-02-12T14:08:39.433Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/plugins/quick-start</loc>
+    <lastmod>2026-02-12T14:08:39.434Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/plugins/settings</loc>
+    <lastmod>2026-02-12T14:08:39.437Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/qoderwork/introduction</loc>
+    <lastmod>2026-02-12T14:08:39.439Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/qoderwork/use-cases</loc>
+    <lastmod>2026-02-12T14:08:39.438Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/quick-start</loc>
+    <lastmod>2026-02-12T14:08:39.437Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/troubleshooting/common-issue</loc>
+    <lastmod>2026-02-12T14:08:39.465Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/troubleshooting/mcp-common-issue</loc>
+    <lastmod>2026-02-12T14:08:39.462Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/troubleshooting/terminal-execution-exceptions</loc>
+    <lastmod>2026-02-12T14:08:39.463Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/troubleshooting/troubleshooting-guide</loc>
+    <lastmod>2026-02-12T14:08:39.465Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/chat/agent</loc>
+    <lastmod>2026-02-12T14:08:39.464Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/chat/ask</loc>
+    <lastmod>2026-02-12T14:08:39.462Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/chat/browser-agent</loc>
+    <lastmod>2026-02-12T14:08:39.455Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/chat/context</loc>
+    <lastmod>2026-02-12T14:08:39.461Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/chat/memory</loc>
+    <lastmod>2026-02-12T14:08:39.467Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/chat/model-context-protocol</loc>
+    <lastmod>2026-02-12T14:08:39.466Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/chat/model-tier-selector</loc>
+    <lastmod>2026-02-25T06:46:59.070Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/chat/overview</loc>
+    <lastmod>2026-02-12T14:08:39.509Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/chat/plan-agent</loc>
+    <lastmod>2026-02-12T14:08:39.513Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/chat/smart-context-control</loc>
+    <lastmod>2026-02-12T14:08:39.511Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/chat/tools</loc>
+    <lastmod>2026-02-12T14:08:39.510Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/commands</loc>
+    <lastmod>2026-02-12T14:08:39.512Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/configure-network-proxy</loc>
+    <lastmod>2026-02-12T14:08:39.520Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/deeplink</loc>
+    <lastmod>2026-02-12T14:08:39.516Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/diff-view</loc>
+    <lastmod>2026-02-12T14:08:39.517Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/indexing</loc>
+    <lastmod>2026-02-12T14:08:39.514Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/inline-chat</loc>
+    <lastmod>2026-02-12T14:08:39.548Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/keyboard-shortcuts</loc>
+    <lastmod>2026-02-12T14:08:39.550Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/next-edit-suggestion</loc>
+    <lastmod>2026-01-28T03:36:34.673Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/quest-mode</loc>
+    <lastmod>2026-02-12T14:08:39.549Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/repo-wiki</loc>
+    <lastmod>2026-02-12T14:08:39.551Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/user-guide/rules</loc>
+    <lastmod>2026-02-12T14:08:39.546Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/Credits</loc>
+    <lastmod>2026-02-12T15:08:31.411Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/account/Billing</loc>
+    <lastmod>2026-02-12T15:08:31.412Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/account/pricing</loc>
+    <lastmod>2026-02-12T15:08:31.412Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/account/teams/about-redeem</loc>
+    <lastmod>2026-02-10T15:33:28.636Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/account/teams/domains</loc>
+    <lastmod>2026-01-28T03:36:34.698Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/account/teams/get-started</loc>
+    <lastmod>2026-01-28T03:36:34.698Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/account/teams/members-and-roles</loc>
+    <lastmod>2026-01-28T03:36:34.696Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/account/teams/shared-add-on-credits</loc>
+    <lastmod>2026-02-10T15:33:29.271Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/account/teams/sso</loc>
+    <lastmod>2026-01-28T03:36:34.694Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/account/teams/teams-pricing</loc>
+    <lastmod>2026-02-10T16:11:03.277Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/cli/Skills</loc>
+    <lastmod>2026-02-12T14:08:39.647Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/cli/acp</loc>
+    <lastmod>2026-02-12T14:08:39.674Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/cli/command</loc>
+    <lastmod>2026-02-12T14:08:39.665Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/cli/qoder-action</loc>
+    <lastmod>2026-02-12T14:08:39.673Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/cli/quick-start</loc>
+    <lastmod>2026-02-12T14:08:39.671Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/cli/subagent</loc>
+    <lastmod>2026-02-12T14:08:39.679Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/cli/using-cli</loc>
+    <lastmod>2026-02-12T14:08:39.674Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/events/discount</loc>
+    <lastmod>2026-02-10T12:48:20.365Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/events/minimax</loc>
+    <lastmod>2026-02-15T16:42:20.341Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/events/newmodel</loc>
+    <lastmod>2026-02-15T16:42:20.340Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/events/referral</loc>
+    <lastmod>2026-01-28T03:36:34.749Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/extensions/skills</loc>
+    <lastmod>2026-02-12T14:08:39.861Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/extensions/subagent</loc>
+    <lastmod>2026-02-12T14:08:39.858Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh</loc>
+    <lastmod>2026-02-12T14:08:39.859Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/plugins/ai-chat</loc>
+    <lastmod>2026-02-12T14:08:39.857Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/plugins/database</loc>
+    <lastmod>2026-02-12T14:08:39.859Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/plugins/inline-chat</loc>
+    <lastmod>2026-02-12T14:08:39.855Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/plugins/introduction</loc>
+    <lastmod>2026-02-12T14:08:39.856Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/plugins/keyboard-shortcuts</loc>
+    <lastmod>2026-02-12T14:08:39.855Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/plugins/next</loc>
+    <lastmod>2026-02-12T14:08:39.882Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/plugins/quick-start</loc>
+    <lastmod>2026-02-12T14:08:39.892Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/plugins/settings</loc>
+    <lastmod>2026-02-12T14:08:39.893Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/qoderwork/introduction</loc>
+    <lastmod>2026-02-12T14:08:39.894Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/qoderwork/use-cases</loc>
+    <lastmod>2026-02-12T14:08:39.897Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/quick-start</loc>
+    <lastmod>2026-02-12T14:08:39.883Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/troubleshooting/common-issue</loc>
+    <lastmod>2026-02-12T14:08:39.896Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/troubleshooting/mcp-common-issue</loc>
+    <lastmod>2026-02-12T14:08:39.902Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/troubleshooting/terminal-execution-exceptions</loc>
+    <lastmod>2026-02-12T14:08:39.895Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/troubleshooting/troubleshooting-guide</loc>
+    <lastmod>2026-02-12T14:08:39.921Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/chat/agent</loc>
+    <lastmod>2026-02-12T14:08:39.922Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/chat/ask</loc>
+    <lastmod>2026-02-12T14:08:39.923Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/chat/browser-agent</loc>
+    <lastmod>2026-02-12T14:08:39.925Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/chat/context</loc>
+    <lastmod>2026-02-12T14:08:39.923Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/chat/memory</loc>
+    <lastmod>2026-02-12T14:08:39.921Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/chat/model-context-protocol</loc>
+    <lastmod>2026-02-12T14:08:39.924Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/chat/model-tier-selector</loc>
+    <lastmod>2026-02-25T06:46:59.071Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/chat/overview</loc>
+    <lastmod>2026-02-12T14:08:39.927Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/chat/plan-agent</loc>
+    <lastmod>2026-02-12T14:08:39.926Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/chat/smart-context-control</loc>
+    <lastmod>2026-02-12T14:08:39.954Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/chat/tools</loc>
+    <lastmod>2026-02-12T14:08:39.949Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/commands</loc>
+    <lastmod>2026-02-12T14:08:39.949Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/configure-network-proxy</loc>
+    <lastmod>2026-02-12T14:08:39.947Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/deeplink</loc>
+    <lastmod>2026-02-12T14:08:39.948Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/diff-view</loc>
+    <lastmod>2026-02-12T14:08:39.947Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/indexing</loc>
+    <lastmod>2026-02-12T14:08:39.951Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/inline-chat</loc>
+    <lastmod>2026-02-12T14:08:39.950Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/keyboard-shortcuts</loc>
+    <lastmod>2026-02-12T14:08:39.952Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/next-edit-suggestion</loc>
+    <lastmod>2026-01-28T03:36:34.863Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/quest-mode</loc>
+    <lastmod>2026-02-12T14:08:39.969Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/repo-wiki</loc>
+    <lastmod>2026-02-12T14:08:39.968Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://docs.qoder.com/zh/user-guide/rules</loc>
+    <lastmod>2026-02-12T14:08:39.970Z</lastmod>
+  </url>
+</urlset>
